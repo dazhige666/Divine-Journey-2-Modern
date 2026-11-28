@@ -3557,7 +3557,7 @@ dj2.quest.db.1744.title=Surprisingly Useful
 dj2.quest.db.1744.desc=If you are an AE veteran, you know how useful this is.
 
 dj2.quest.db.1745.title=Magic Card: Polymerization
-dj2.quest.db.1745.desc=You no longer need to put fluid buckets into the crafting table. Tip: middle-click a fluid in the pattern terminal to edit its exact amount.
+dj2.quest.db.1745.desc=You no longer need to put fluid buckets into the crafting table.%n%nTip: middle-click a fluid in the pattern terminal to edit its exact amount.
 
 dj2.quest.db.1746.title=Perfect!
 dj2.quest.db.1746.desc=Tired of dumb automation interfaces? Now you have the perfect solution.
@@ -3572,4 +3572,4 @@ dj2.quest.db.1750.desc=128x, here I come!
 dj2.quest.db.1751.title=Drawer (Built-in Cobble Generator)
 dj2.quest.db.1751.desc=Low floor, but a much higher ceiling! And very expensive.
 dj2.quest.db.1752.title=Lightweight Wireless Transfer
-dj2.quest.db.1752.desc=Cheap and weak, or expensive and powerful.%n%n§7Right-click a drawer to record its position, then install the upgrade in another drawer; the latter will pull items from the former.§r
+dj2.quest.db.1752.desc=Cheap and weak, or expensive and powerful.%n%n§7Tip: right-click a drawer to record its position, then install the upgrade in another drawer; the latter will pull items from the former.§r
