@@ -8,3 +8,4 @@ dj2.xnet.controller.channel=每活跃频道：5 RF/t
 dj2.xnet.controller.operation=每次操作：10 RF
 dj2.xnet.controller.idle=待机：5 RF/t
 dj2.mmce.controller.tooltip=手持木棍右键控制器，可自动搭建机器。
+dj2.te.pending_recipe=§e待补配方，暂时使用的是原版的§r

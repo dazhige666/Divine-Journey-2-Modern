@@ -8,3 +8,4 @@ dj2.xnet.controller.channel=Per active channel: 5 RF/t
 dj2.xnet.controller.operation=Per operation: 10 RF
 dj2.xnet.controller.idle=Idle: 5 RF/t
 dj2.mmce.controller.tooltip=Right-click the controller with a stick to auto-build the machine.
+dj2.te.pending_recipe=§eRecipe pending; using the mod's default for now§r

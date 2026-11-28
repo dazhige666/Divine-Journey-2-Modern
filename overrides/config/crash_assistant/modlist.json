@@ -1502,13 +1502,13 @@
     "curseForgeHash": 965509518,
     "modrinthHash": "376843864b9b7c117d4aa98c24c227a76b2d4fde"
   },
-  "thaumicenergistics-extended_life-2.2.7.jar": {
-    "jarName": "thaumicenergistics-extended_life-2.2.7.jar",
+  "thaumic-energistics-extended-life-1.12.2-2.5.2.jar": {
+    "jarName": "thaumic-energistics-extended-life-1.12.2-2.5.2.jar",
     "modId": "thaumicenergistics",
     "name": "Thaumic Energistics",
-    "version": "2.2.7",
-    "curseForgeHash": 3163442697,
-    "modrinthHash": "fcee304c1d700bd1c580157dfeed23e926315d01"
+    "version": "2.5.2",
+    "curseForgeHash": 811075229,
+    "modrinthHash": "1e4bfc3ff156841e25c05d781bed0b8478ffc7ac"
   },
   "ThaumicInventoryScanning_1.12.2-2.0.10.jar": {
     "jarName": "ThaumicInventoryScanning_1.12.2-2.0.10.jar",

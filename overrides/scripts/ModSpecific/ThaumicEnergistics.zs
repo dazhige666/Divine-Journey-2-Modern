@@ -3,6 +3,7 @@
 
 import mods.thaumcraft.ArcaneWorkbench;
 import mods.thaumcraft.Infusion;
+import crafttweaker.game.IGame;
 
 print("STARTING ThaumicEnergistics.zs");
 
@@ -99,5 +100,10 @@ mods.extendedcrafting.TableCrafting.addShaped(<thaumicenergistics:essentia_cell_
 [<alchemistry:ingot:117>, <contenttweaker:clay>, <thaumicenergistics:essentia_cell_64k>, <contenttweaker:clay>, <extracells:storage.component:3>, <contenttweaker:clay>, <thaumicenergistics:essentia_cell_64k>, <contenttweaker:clay>, <alchemistry:ingot:117>],
 [<alchemistry:ingot:117>, <alchemistry:ingot:114>, <contenttweaker:clay>, <alchemistry:ingot:114>, <thaumicenergistics:essentia_cell_64k>, <alchemistry:ingot:114>, <contenttweaker:clay>, <alchemistry:ingot:114>, <alchemistry:ingot:117>],
 [<alchemistry:ingot:117>, <alchemistry:ingot:117>, <alchemistry:ingot:117>, <alchemistry:ingot:117>, <alchemistry:ingot:114>, <alchemistry:ingot:117>, <alchemistry:ingot:117>, <alchemistry:ingot:117>, <alchemistry:ingot:117>]]);
+
+// Pending pack recipes: keep the mod defaults for now
+<thaumicenergistics:essentia_level_emitter>.addTooltip(game.localize("dj2.te.pending_recipe"));
+<thaumicenergistics:wireless_essentia_terminal>.addTooltip(game.localize("dj2.te.pending_recipe"));
+<thaumicenergistics:essentia_interface>.addTooltip(game.localize("dj2.te.pending_recipe"));
 
 print("ENDING ThaumicEnergistics.zs");
