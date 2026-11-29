@@ -172,6 +172,46 @@
         "bounds": [72,104,24,24],
         "padding": [11,11,11,11],
         "sliceMode": 2
+      },
+      "betterquesting:quest_ex_rounded_square_locked":
+      {
+        "textureType": "betterquesting:texture_sliced",
+        "atlas": "dj2:textures/gui/dj2_gui.png",
+        "bounds": [0,104,24,24],
+        "padding": [11,11,11,11],
+        "sliceMode": 2
+      },
+      "betterquesting:quest_ex_rounded_square_unlocked":
+      {
+        "textureType": "betterquesting:texture_sliced",
+        "atlas": "dj2:textures/gui/dj2_gui.png",
+        "bounds": [0,104,24,24],
+        "padding": [11,11,11,11],
+        "sliceMode": 2
+      },
+      "betterquesting:quest_ex_rounded_square_unclaimed":
+      {
+        "textureType": "betterquesting:texture_sliced",
+        "atlas": "dj2:textures/gui/dj2_gui.png",
+        "bounds": [0,104,24,24],
+        "padding": [11,11,11,11],
+        "sliceMode": 2
+      },
+      "betterquesting:quest_ex_rounded_square_completed":
+      {
+        "textureType": "betterquesting:texture_sliced",
+        "atlas": "dj2:textures/gui/dj2_gui.png",
+        "bounds": [0,104,24,24],
+        "padding": [11,11,11,11],
+        "sliceMode": 2
+      },
+      "betterquesting:quest_ex_rounded_square_repeatable":
+      {
+        "textureType": "betterquesting:texture_sliced",
+        "atlas": "dj2:textures/gui/dj2_gui.png",
+        "bounds": [0,104,24,24],
+        "padding": [11,11,11,11],
+        "sliceMode": 2
       }
     },
     "colors":
