@@ -247,13 +247,13 @@
     "curseForgeHash": 4114836926,
     "modrinthHash": "e67fc569343332dc3b04f1bdb6d3dda99cbef609"
   },
-  "BetterQuesting-3.5.329.jar": {
-    "jarName": "BetterQuesting-3.5.329.jar",
+  "BetterQuestingUnofficial-4.3.2.jar": {
+    "jarName": "BetterQuestingUnofficial-4.3.2.jar",
     "modId": "betterquesting",
-    "name": "Better Questing",
-    "version": "3.5.329",
-    "curseForgeHash": 1334472196,
-    "modrinthHash": "45b1b20dfbd79c64f226625076f228e4efec4586"
+    "name": "Better Questing Unofficial",
+    "version": "4.3.2",
+    "curseForgeHash": 1946486452,
+    "modrinthHash": "731d1382263ded3a2864d46a4f67c275aac0a20d"
   },
   "bewitchment-1.12.2-0.0.22.65.jar": {
     "jarName": "bewitchment-1.12.2-0.0.22.65.jar",
@@ -1438,14 +1438,7 @@
     "curseForgeHash": 855679918,
     "modrinthHash": "89faa64364dfaa6799392e8f71da95e7b5af1144"
   },
-  "StandardExpansion-3.4.173.jar": {
-    "jarName": "StandardExpansion-3.4.173.jar",
-    "modId": "bq_standard",
-    "name": "Standard Expansion",
-    "version": "3.4.173",
-    "curseForgeHash": 111686752,
-    "modrinthHash": "aeea1502862382cf9859c495f1494e2bc7cc1d33"
-  },
+
   "StorageDrawers-1.12.2-5.5.0.jar": {
     "jarName": "StorageDrawers-1.12.2-5.5.0.jar",
     "modId": "storagedrawers",
