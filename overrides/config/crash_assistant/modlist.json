@@ -247,13 +247,13 @@
     "curseForgeHash": 4114836926,
     "modrinthHash": "e67fc569343332dc3b04f1bdb6d3dda99cbef609"
   },
-  "BetterQuestingUnofficial-4.3.2.jar": {
-    "jarName": "BetterQuestingUnofficial-4.3.2.jar",
+  "BetterQuestingUnofficial-4.3.1.jar": {
+    "jarName": "BetterQuestingUnofficial-4.3.1.jar",
     "modId": "betterquesting",
     "name": "Better Questing Unofficial",
-    "version": "4.3.2",
-    "curseForgeHash": 1946486452,
-    "modrinthHash": "731d1382263ded3a2864d46a4f67c275aac0a20d"
+    "version": "4.3.1",
+    "curseForgeHash": 2639459660,
+    "modrinthHash": "8ec8bec44c390b2b6ee7853e9ea390367586ea78"
   },
   "bewitchment-1.12.2-0.0.22.65.jar": {
     "jarName": "bewitchment-1.12.2-0.0.22.65.jar",
@@ -324,13 +324,13 @@
     "curseForgeHash": 3415584238,
     "modrinthHash": "98bfad8a161266df8cce803d6d700b79ba9034ed"
   },
-  "BQTweaker-1.3.5.jar": {
-    "jarName": "BQTweaker-1.3.5.jar",
-    "modId": "bqtweaker",
-    "name": "BQTweaker",
-    "version": "1.3.5",
-    "curseForgeHash": 1491963151,
-    "modrinthHash": "dbc3c497e3ad604c4f02f66b2e919cda632e72fd"
+  "BQUTweaker-1.3.7.jar": {
+    "jarName": "BQUTweaker-1.3.7.jar",
+    "modId": "bqutweaker",
+    "name": "BQUTweaker",
+    "version": "1.3.7",
+    "curseForgeHash": 258647375,
+    "modrinthHash": "9881ba600aa4f0100c28b769b45e834f87ebcbfd"
   },
   "BrandonsCore-1.12.2-2.4.20.162-universal.jar": {
     "jarName": "BrandonsCore-1.12.2-2.4.20.162-universal.jar",

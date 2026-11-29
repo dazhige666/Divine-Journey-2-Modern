@@ -424,7 +424,7 @@
     {
       "slug": "better-questing-unofficial",
       "projectID": 629629,
-      "fileID": 8097689,
+      "fileID": 7859791,
       "required": true
     },
     {
@@ -1120,9 +1120,9 @@
       "required": true
     },
     {
-      "slug": "bqtweaker",
-      "projectID": 423758,
-      "fileID": 4448659,
+      "slug": "bqutweaker",
+      "projectID": 905701,
+      "fileID": 4733466,
       "required": true
     },
     {
