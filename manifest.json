@@ -1102,6 +1102,12 @@
       "required": true
     },
     {
+      "slug": "quark-oddities",
+      "projectID": 301051,
+      "fileID": 2604798,
+      "required": true
+    },
+    {
       "slug": "quark-rotn-edition",
       "projectID": 417392,
       "fileID": 7215216,
