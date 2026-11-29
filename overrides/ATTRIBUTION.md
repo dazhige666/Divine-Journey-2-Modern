@@ -26,10 +26,23 @@
     - 2026-11-14：修正傀儡任务译名（1039 铁制、1074 玉制、1082 正文中的「泥制傀儡」，共 5 行），并把 22 处未转义的 `%` 改为 `%%`（1577 标题与 21 条描述中的百分比、URL 编码），共 27 行。未增删任务内容。
 - 源代码获取：上述项目地址，以及本仓库 `Divine-Journey-2-Modren`（同样以 GPL-3.0 发布）。若后续修改汉化文本，会在本文件记录修改日期与内容，并在本仓库同步发布修改后的源文件。
 
-## I18nUpdateMod
+## 1.1.0 新增或升级的模组
 
-- 通过 CurseForge manifest 引用（projectID `297404`，fileID `7173159`），不随本包再分发。
-- 许可：AGPL-3.0，版权归 CFPAOrg 及其贡献者。
+- **Better Questing Unofficial 4.3.1**（projectID `629629`，fileID `7859791`）：CleanroomMC 的维护分支，MIT 许可，版权归 Funwayguy、CleanroomMC 及其贡献者。本包固定在 4.3.1：4.3.2 删掉了 `GuiHome.bookmark`，BQUTweaker 会因 `NoSuchFieldError` 崩溃。
+- **BQUTweaker 1.3.7**（projectID `905701`，fileID `4733466`）：BQTweaker 的 Unofficial 分支，负责章节页重排与描述内嵌；通过 manifest 引用，不随包分发。
+- **Thaumic Energistics Extended Life 2.5.2**（projectID `849094`，fileID `8416527`）：MIT 许可，版权归 Nividica、BrockWS、Delfayne 及贡献者。1.1.0 由 2.2.7 升级；新增的源质接口 / 无线源质终端 / 源质等级发射器暂用原版配方，并加「待补配方」提示。
+- **MeowmelDrawers 5.6.0**（projectID `1303187`，fileID `7042531`）：Storage Drawers 的维护分支，源自 jaquadro 的 StorageDrawers（MIT）；本包用它替换 StorageDrawers / FluidDrawers / FramedCompactingDrawers。
+- **Quark Oddities 1.12.2**（projectID `301051`，fileID `2604798`）：Vazkii 的 Quark 附加模块；本包只启用背包与矩阵附魔，其余功能关闭。
+- **Portable Drill 1.2.1**（projectID `409965`，fileID `3166334`）：Yako 的沉浸工程便携岩芯钻井。
+- 以上模组均通过 CurseForge manifest 引用、不随本包再分发，许可细节以各项目页面为准。
+
+## 已移除
+
+- **I18nUpdateMod**（projectID `297404`）：1.1.0 起移除。中文改为随包覆盖（`overrides/resources/` 与 `overrides/oresources/`），不再在运行时下载 CFPA 语言包。
+- **AE2 Stuff / BD Lib**：2026-11-25 移除。
+- **BQTweaker**（projectID `423758`）：换成 BQUTweaker。
+- **Fluid Drawers + libnine**：由 MeowmelDrawers 取代。
+- **Actinium**：从未进入发布包（光影仍为手动安装 OptiFine）。
 
 ## Noel357 补充包
 
@@ -46,8 +59,8 @@
   - XNet 1.12-1.8.2 + XNet: Additions 0.1.2：17 条配方新增、16 条移除；9 条 tooltip；配置 `xnet`、`xnetadditions`。
   - SFM: Unofficial Backport 4.1.0：22 条配方新增、20 条移除；Network Tool 使用 Better P2P 高级内存卡；配置 `superfactorymanager`。
   - Mekanism 工厂升级；EnderIO 输出锁、RFTools waitMode、Roots 生成展示；恐惧之地剑/盾、暗钢剑堆叠数 8。
-  - Fluid Drawers 1.0.7 + libnine 1.2.1（作者 phantamanta44）：通过 CurseForge 引入；新增一个生活类配方脚本（基础储罐），未补 `zh_cn` 语言键。
-  - AE2 Fluid Crafting 2.5.13-r（作者 GlodBlock，credits phantamanta44；CF 623955/5315135）。
+  - Fluid Drawers 1.0.7 + libnine 1.2.1（作者 phantamanta44）：通过 CurseForge 引入；新增一个生活类配方脚本（基础储罐），未补 `zh_cn` 语言键。（1.1.0 起 Fluid Drawers 已移除，改由 MeowmelDrawers 提供。）
+  - AE2 Fluid Crafting 2.5.13-r（作者 GlodBlock，credits phantamanta44；CF 623955/5315135）。（1.1.0 起由 AE2FCRU 2.7.11 取代。）
   - Neeve's AE2: Extended Life Additions 1.6.4（作者 NotMyWing；CF 884359/5380800）。
   - PackagedExCrafting 1.0.2.6（作者 thelm；CF 322861/4415275）。
 - 修改说明：4 条配方按仓库 MMCE/Addons 字段兼容调整；激光产能 320000 → 1280000；SFM Network Tool 改用 Better P2P 高级内存卡；Fluid Drawers 基础储罐改用本仓库配方；AE2FC / Nae2 / PackagedExCrafting 三个脚本按仓库版本去掉不存在的 `dj2.noel357_add.desc0` tooltip。
