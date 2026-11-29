@@ -44,4 +44,8 @@ Carving.addVariation("sandstonesoul", <quark:soul_sandstone>);
 Carving.addVariation("sandstonesoul", <quark:soul_sandstone:1>);
 Carving.addVariation("sandstonesoul", <quark:soul_sandstone:2>);
 
+// Backpack
+recipes.remove(<quark:backpack>);
+recipes.addShaped(<quark:backpack>, [[<totemic:buffalo_items:0>,<roots:wildwood_planks>,<totemic:buffalo_items:0>],[<contenttweaker:charred_stone>,<ironchest:iron_chest:2>,<contenttweaker:charred_stone>],[<totemic:buffalo_items:0>,<roots:wildwood_planks>,<totemic:buffalo_items:0>]]);
+
 print("ENDING Quark.zs");
