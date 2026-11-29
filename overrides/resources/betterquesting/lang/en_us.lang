@@ -3575,3 +3575,5 @@ dj2.quest.db.1752.title=Lightweight Wireless Transfer
 dj2.quest.db.1752.desc=Cheap and weak, or expensive and powerful.%n%n§7Tip: right-click a drawer to record its position, then install the upgrade in another drawer; the latter will pull items from the former.§r
 dj2.quest.db.1753.title=My Favorite Backpack
 dj2.quest.db.1753.desc=Vazkii really knows what MC players want, doesn't he?%n%n§7Tip: I've also enabled Matrix Enchanting. Have fun!§r
+dj2.quest.db.1754.title=Portable Prospector
+dj2.quest.db.1754.desc=No more hauling the Core Sample Drill around: one click reveals the ores in the current chunk.%n%n§7Tip: each scan costs 10,000 FE; it holds up to 100,000 FE.§r
