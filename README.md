@@ -5,7 +5,7 @@ Minecraft 1.12.2 专家级整合包，基于 [Divine Journey 2](https://github.c
 <div align="center">
 
 [![Minecraft Version](https://img.shields.io/badge/Minecraft-1.12.2-yellow.svg?style=for-the-badge)](/manifest.json)
-[![Version](https://img.shields.io/badge/Version-1.0.2-orange.svg?style=for-the-badge)](https://github.com/dazhige666/Divine-Journey-2-Modren/releases)
+[![Version](https://img.shields.io/badge/Version-1.1.0-orange.svg?style=for-the-badge)](https://github.com/dazhige666/Divine-Journey-2-Modren/releases)
 [![License](https://img.shields.io/badge/License-GPL--3.0-yellow.svg?style=for-the-badge)](/LICENSE)
 [![Based on Divine Journey 2](https://img.shields.io/badge/Based%20on-DJ2%202.23.4-blue.svg?style=for-the-badge)](https://github.com/Divine-Journey-2/Divine-Journey-2)
 
@@ -13,12 +13,22 @@ Minecraft 1.12.2 专家级整合包，基于 [Divine Journey 2](https://github.c
 
 ## 这是什么
 
-DJ2 Modern 是 Divine Journey 2 的改版，当前是 1.0.2。改造集中在四个方向：
+DJ2 Modern 是 Divine Journey 2 的改版，当前是 1.1.0。改造集中在四个方向：
 
 - **跑得更快**：启动路径上做了三处针对性改动，见下面的[性能](#性能)一节。
 - **维护得下去**：停更的多方块机器体系换成 MMCE，HUD 与小地图换成还在更新的替代品，运行层迁到 Cleanroom。
 - **中文内置**：任务书、本包自定义文本与各模组的汉化覆盖都随包分发，中文不再依赖运行时下载。
 - **界面重做**：图片化主菜单，按钮文字走原版语言键（跟着游戏语言走）。
+
+## 1.1.0 更新了什么
+
+| 方向 | 内容 |
+|---|---|
+| 新增模组 | Quark Oddities（只开背包与矩阵附魔）、Portable Drill、BetterQuesting Unofficial 4.3.1 + BQUTweaker、Thaumic Energistics 2.5.2、AE2 UEL 0.56.6 + AE2FCRU；移除 I18nUpdateMod / AE2 Stuff / BQTweaker；manifest 241 条 |
+| XNet | 传输速率与缓存重平衡、控制器与无线耗电重设、无线系统与路由线缆/连接器封禁 |
+| 抽屉 | 六级/七级容量升级（64x / 128x）、无线节点与造石升级配方重做、创造升级改七级前置 |
+| 任务 | 新增 19 个任务（1736–1754），覆盖 XNet、SFM、AE2、封包合成、抽屉与探矿器 |
+| 其他 | 创造磨粉机 1 万亿 GP、便携探矿器（每次 10,000 FE）、装满流体的蓄水槽不再刷 JEI、HUD 位置与缩放调整 |
 
 ## 1.0.2 更新了什么
 
@@ -138,7 +148,7 @@ An expert-level Minecraft 1.12.2 modpack, built on [Divine Journey 2](https://gi
 <div align="center">
 
 [![Minecraft Version](https://img.shields.io/badge/Minecraft-1.12.2-yellow.svg?style=for-the-badge)](/manifest.json)
-[![Version](https://img.shields.io/badge/Version-1.0.2-orange.svg?style=for-the-badge)](https://github.com/dazhige666/Divine-Journey-2-Modren/releases)
+[![Version](https://img.shields.io/badge/Version-1.1.0-orange.svg?style=for-the-badge)](https://github.com/dazhige666/Divine-Journey-2-Modren/releases)
 [![License](https://img.shields.io/badge/License-GPL--3.0-yellow.svg?style=for-the-badge)](/LICENSE)
 [![Based on Divine Journey 2](https://img.shields.io/badge/Based%20on-DJ2%202.23.4-blue.svg?style=for-the-badge)](https://github.com/Divine-Journey-2/Divine-Journey-2)
 
@@ -146,12 +156,22 @@ An expert-level Minecraft 1.12.2 modpack, built on [Divine Journey 2](https://gi
 
 ## What this is
 
-DJ2 Modern is a rework of Divine Journey 2, currently at 1.0.2. It goes in four directions:
+DJ2 Modern is a rework of Divine Journey 2, currently at 1.1.0. It goes in four directions:
 
 - **Start faster.** Three targeted changes on the startup path — see [Performance](#performance).
 - **Stay maintainable.** The abandoned multiblock system is replaced by MMCE, the HUD and minimap by mods that are still updated, and the runtime moved to Cleanroom.
 - **Ship Chinese.** The quest book, this pack's own text and the per-mod Chinese overrides are all bundled, so Chinese no longer depends on a runtime download.
 - **Redo the interface.** An image-based main menu whose button labels come from vanilla language keys, so they follow the game language.
+
+## What changed in 1.1.0
+
+| Area | Change |
+|---|---|
+| New mods | Quark Oddities (backpacks and matrix enchanting only), Portable Drill, BetterQuesting Unofficial 4.3.1 + BQUTweaker, Thaumic Energistics 2.5.2, AE2 UEL 0.56.6 + AE2FCRU; removed I18nUpdateMod / AE2 Stuff / BQTweaker; manifest now 241 entries |
+| XNet | Rebalanced transfer rates and buffers, new controller and wireless power costs, wireless system and routing cable/connector disabled |
+| Drawers | Tier 6/7 storage upgrades (64x / 128x), reworked wireless and stone upgrade recipes, creative upgrade now requires tier 7 |
+| Quests | 19 new quests (1736–1754) covering XNet, SFM, AE2, PackagedExCrafting, drawers and the Portable Drill |
+| Misc | Creative mill at 1 trillion GP, Portable Drill (10,000 FE per scan), fluid-filled tanks no longer flood JEI, HUD position and scale tweaks |
 
 ## What changed in 1.0.2
 
