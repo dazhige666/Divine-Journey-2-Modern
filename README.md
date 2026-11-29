@@ -38,7 +38,7 @@ DJ2 Modern 是 Divine Journey 2 的改版，当前是 1.1.0。改造集中在四
 | 刷怪机 | 5×5×5 新结构，6 个任意等级输出仓、生命源质输入；任务 622 同步；水晶与暮色/被动配方改展示模式，JEI 页高从 15 降到 14 |
 | 界面/HEI | 隐藏 42 个 MMCE / Addons 冗余条目；机器控制器加“木棍右键自动搭建”提示 |
 | 启动/修复 | StellarCore / VintageFix 配置回归；关闭 EnderIO Painter 的 JEI 插件；修复任务 622 输出仓 `Damage:32767` 导致的崩溃 |
-| 文档 | README 推荐材质包、`overrides/RESOURCEPACKS.md`、ATTRIBUTION 与维护文档更新 |
+| 文档 | README 推荐材质包、ATTRIBUTION 与维护文档更新 |
 
 ## 1.0.1 更新了什么
 
@@ -58,7 +58,7 @@ DJ2 Modern 是 Divine Journey 2 的改版，当前是 1.1.0。改造集中在四
 
 ## 推荐材质包
 
-下面这套是 作者本人正在用的组合；完整安装说明见 [`overrides/RESOURCEPACKS.md`](overrides/RESOURCEPACKS.md)。
+下面这套是 作者本人正在用的组合。
 
 游戏内“已选资源包”列表**越靠上优先级越高**（[官方说明](https://help.minecraft.net/hc/en-us/articles/40080080733069)）。下面编号 1–8 就是游戏内**从上到下**的摆放顺序：1 在最上面，8 在最下面。
 
@@ -181,7 +181,7 @@ DJ2 Modern is a rework of Divine Journey 2, currently at 1.1.0. It goes in four 
 | Mob Loot Fabricator | New 5×5×5 structure with six any-tier output hatches and a life-essence input; quest 622 updated; crystal, Twilight and passive recipes moved to display mode, reducing the JEI page height from 15 to 14 |
 | UI / HEI | 42 redundant MMCE / Addons entries hidden; controller tooltip for stick-based auto-building |
 | Startup / fixes | StellarCore and VintageFix configs restored; EnderIO Painter JEI plugin disabled; fixed the quest 622 crash caused by output-bus `Damage:32767` |
-| Docs | Recommended resource packs in README, `overrides/RESOURCEPACKS.md`, attribution and maintenance docs updated |
+| Docs | Recommended resource packs in README, attribution and maintenance docs updated |
 
 ## What changed in 1.0.1
 
@@ -201,7 +201,7 @@ DJ2 Modern is a rework of Divine Journey 2, currently at 1.1.0. It goes in four 
 
 ## Recommended resource packs
 
-The list below is the set used by the DJ2 official instance; full instructions: [`overrides/RESOURCEPACKS.md`](overrides/RESOURCEPACKS.md).
+The list below is the set used by the DJ2 official instance.
 
 In the in-game Selected list, the **top entry has the highest priority** ([official help](https://help.minecraft.net/hc/en-us/articles/40080080733069)). The numbers 1–8 below are the order from top to bottom: 1 is at the top, 8 at the bottom.
 
