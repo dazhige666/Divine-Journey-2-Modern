@@ -1,0 +1,86 @@
+name: 崩溃报告
+description: 游戏崩溃、启动失败、卡死。请附上完整日志和复现步骤。
+title: "[崩溃] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。提交前请先确认：
+
+        - 用的是**最新版本**（当前 1.1.0，主菜单左下角可见）；
+        - 没有自行增删模组、没有替换 OptiFine；
+        - 日志是**这次**崩溃产生的，不是别人的。
+
+  - type: input
+    id: version
+    attributes:
+      label: 整合包版本
+      placeholder: 1.1.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: launcher
+    attributes:
+      label: 启动器
+      options:
+        - Prism Launcher
+        - HMCL
+        - CurseForge App
+        - 其他
+    validations:
+      required: true
+
+  - type: dropdown
+    id: java
+    attributes:
+      label: Java 版本
+      description: 本包默认由 Relauncher 启动自带的 Zulu 25
+      options:
+        - Zulu 25（整合包自带）
+        - 其他发行版的 Java 25
+        - Java 21 或更早
+        - 不清楚
+    validations:
+      required: true
+
+  - type: textarea
+    id: log
+    attributes:
+      label: 崩溃日志
+      description: |
+        粘贴 `logs/latest.log` 或崩溃报告的完整内容。
+        太长的话先传到 https://mclo.gs ，只贴链接也可以。
+      render: text
+      placeholder: https://mclo.gs/xxxxxxx
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 越具体越好；如果是打开某个界面就崩，写明是哪个界面。
+      placeholder: |
+        1. 进入存档
+        2. 打开背包
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 其他信息
+      description: 截图、当时在做什么、是否每次都崩、额外装了什么模组或材质包
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我使用的是最新版本，且没有增删或替换模组
+          required: true

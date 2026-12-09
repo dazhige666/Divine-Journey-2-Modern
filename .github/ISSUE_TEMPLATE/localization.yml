@@ -1,0 +1,53 @@
+name: 汉化问题
+description: 文字显示为英文、乱码、错译或漏翻。
+title: "[汉化] "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先确认用的是**最新版本**（当前 1.1.0）。如果同一处文字在英文客户端也异常，请改用「崩溃报告」模板。
+
+        已知的、暂时无法修的情况：部分模组把英文直接写在脚本或 jar 里，覆盖层语言文件改不到。
+
+  - type: input
+    id: version
+    attributes:
+      label: 整合包版本
+      placeholder: 1.1.0
+    validations:
+      required: true
+
+  - type: input
+    id: where
+    attributes:
+      label: 出现位置
+      description: 物品/方块名、任务编号、机器界面、JEI 页面、加载提示……尽量具体
+      placeholder: 任务 622 正文 / 刷怪机 JEI 页
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: 当前显示（或截图）
+      description: 直接贴文字，或把截图拖进来
+      render: text
+    validations:
+      required: true
+
+  - type: input
+    id: expected
+    attributes:
+      label: 期望显示
+      placeholder: 中文应该显示成什么
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: 其他信息
+      description: 例如：用的是什么资源包、是否装了其他汉化模组、能否稳定复现
+    validations:
+      required: false
