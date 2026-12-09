@@ -91,8 +91,10 @@ add('actuallyadditions.empowerer', item('actuallyadditions:block_display_stand')
 
 
 /// show blood magic altar tiers
+// Escaped, not literal: GroovyScript 1.4.3 compiles .groovy with the JVM default charset,
+// so the section sign becomes mojibake when that charset is not UTF-8.
 def tier(ItemStack stack, String display, int amount) {
-    stack.withNbt(['display': ['Name': '§r§dTier ' + display]]) * amount
+    stack.withNbt(['display': ['Name': '\u00a7r\u00a7dTier ' + display]]) * amount
 }
 def rune(String display, int amount) {
     tier(item('bloodmagic:blood_rune'), display, amount)
