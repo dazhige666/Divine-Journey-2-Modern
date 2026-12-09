@@ -23,8 +23,10 @@ def log = { Object message ->
 // getFormattedTooltip cannot interpolate arguments into a language key. Both the words
 // and the language are read once at load, so switching language needs a reload.
 boolean zh = Minecraft.getMinecraft()?.gameSettings?.language?.toLowerCase()?.startsWith("zh")
-String consumeWord = zh ? "消耗" : "Consume"
-String produceWord = zh ? "产出" : "Produce"
+// Escaped, not literal: GroovyScript 1.4.3 compiles .groovy with the JVM default charset,
+// so literal CJK becomes mojibake when that charset is not UTF-8.
+String consumeWord = zh ? "\u6d88\u8017" : "Consume"
+String produceWord = zh ? "\u4ea7\u51fa" : "Produce"
 
 // Doubles as the idempotency marker: a reload must not stack duplicate lines.
 // Matches both the English wording and the older Chinese one, so switching does not
