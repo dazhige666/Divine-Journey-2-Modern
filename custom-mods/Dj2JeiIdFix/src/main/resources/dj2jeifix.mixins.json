@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.7.11",
+  "package": "dj2.jeifix.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "MixinAspectHelper",
+    "MixinDemonWillHelper",
+    "MixinLifeEssenceHelper"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,8 @@
+[{
+  "modid": "dj2jeifix",
+  "name": "DJ2 JEI Resource Id Fix",
+  "description": "Gives Modular Machinery CE's JEI ingredients (aspect, demon will, life essence) real resource ids, so HEI can build IngredientListElements for them.",
+  "version": "1.0.0",
+  "mcversion": "1.12.2",
+  "authorList": ["Divine Journey 2 Modern"]
+}]
