@@ -47,6 +47,9 @@ recipes.remove(<minecraft:chest>); // Add Mini Chest -> Chest conversion
 recipes.addShaped(<minecraft:chest>, [[<ore:logWood>,<ore:plankWood>,<ore:logWood>],[<ore:plankWood>,<ore:nuggetIron>,<ore:plankWood>],[<ore:logWood>,<ore:plankWood>,<ore:logWood>]]);
 recipes.addShaped(<minecraft:chest>, [[<extrautils2:minichest>,<extrautils2:minichest>,<extrautils2:minichest>],[<extrautils2:minichest>,<extrautils2:minichest>,<extrautils2:minichest>],[<extrautils2:minichest>,<extrautils2:minichest>,<extrautils2:minichest>]]);
 
+// Sticks
+recipes.addShaped(<minecraft:stick> * 16, [[<ore:logWood>],[<ore:logWood>]]);
+
 // Hopper
 recipes.remove(<minecraft:hopper>);
 recipes.addShaped(<minecraft:hopper>, [[<thermalfoundation:material:32>,null,<thermalfoundation:material:32>],[<thermalfoundation:material:32>,<ore:chestWood>,<thermalfoundation:material:32>],[null,<thermalfoundation:material:32>,null]]);
