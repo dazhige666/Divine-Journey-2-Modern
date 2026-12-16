@@ -56,6 +56,18 @@ mods.extendedcrafting.TableCrafting.addShaped(<storagedrawers:upgrade_creative:1
 [<storagedrawers:upgrade_creative>, <storagedrawers:upgrade_creative>, <storagedrawers:upgrade_creative>, <storagedrawers:upgrade_creative>, <storagedrawers:upgrade_creative>, <storagedrawers:upgrade_creative>, <storagedrawers:upgrade_creative>, <storagedrawers:upgrade_creative>, <storagedrawers:upgrade_creative>]]);
 
 
+// Oak Drawers from non-vanilla planks
+val nonVanillaPlanks = <ore:dj2NonVanillaPlanks>;
+for plank in <ore:plankWood>.items {
+    if (plank.definition.id != "minecraft:planks") {
+        nonVanillaPlanks.add(plank);
+    }
+}
+
+recipes.addShaped(<storagedrawers:basicdrawers:0>.withTag({material: "oak"}), [[<ore:dj2NonVanillaPlanks>,<ore:dj2NonVanillaPlanks>,<ore:dj2NonVanillaPlanks>],[null,<ore:chestWood>,null],[<ore:dj2NonVanillaPlanks>,<ore:dj2NonVanillaPlanks>,<ore:dj2NonVanillaPlanks>]]);
+recipes.addShaped(<storagedrawers:basicdrawers:1>.withTag({material: "oak"}) * 2, [[<ore:dj2NonVanillaPlanks>,<ore:chestWood>,<ore:dj2NonVanillaPlanks>],[<ore:dj2NonVanillaPlanks>,<ore:dj2NonVanillaPlanks>,<ore:dj2NonVanillaPlanks>],[<ore:dj2NonVanillaPlanks>,<ore:chestWood>,<ore:dj2NonVanillaPlanks>]]);
+recipes.addShaped(<storagedrawers:basicdrawers:2>.withTag({material: "oak"}) * 4, [[<ore:dj2NonVanillaPlanks>,<ore:chestWood>,<ore:dj2NonVanillaPlanks>],[<ore:dj2NonVanillaPlanks>,<ore:dj2NonVanillaPlanks>,<ore:dj2NonVanillaPlanks>],[<ore:dj2NonVanillaPlanks>,<ore:chestWood>,<ore:dj2NonVanillaPlanks>]]);
+
 // Drawer Tooltips
 function getNested(inTag as IData, keys as string[], alt as IData) as IData {
     var tag = inTag;
