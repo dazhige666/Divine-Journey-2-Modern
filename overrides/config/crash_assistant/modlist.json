@@ -652,7 +652,14 @@
     "curseForgeHash": 3266969881,
     "modrinthHash": "69dde2f0c2b2c204a66f5ae5c704a39f6b08c6ef"
   },
-  "fermiumasm-5.31.jar": {
+  "fancyoutlines-1.12.2-1.0.3.jar": {
+    "jarName": "fancyoutlines-1.12.2-1.0.3.jar",
+    "modId": "fancyoutlines",
+    "name": "Fancy Outlines",
+    "version": "1.12.2-1.0.3",
+    "curseForgeHash": 1575858085,
+    "modrinthHash": "34994f626213fa21141e3159ddf38cf073fb1f90"
+  },  "fermiumasm-5.31.jar": {
     "jarName": "fermiumasm-5.31.jar",
     "modId": "normalasm",
     "name": "FermiumASM",

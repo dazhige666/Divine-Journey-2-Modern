@@ -1490,6 +1490,12 @@
       "projectID": 409965,
       "fileID": 3166334,
       "required": true
+    },
+    {
+      "slug": "fancy-outlines",
+      "projectID": 1464990,
+      "fileID": 7754853,
+      "required": true
     }
   ],
   "overrides": "overrides"
