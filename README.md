@@ -5,7 +5,7 @@ Minecraft 1.12.2 专家级整合包，基于 [Divine Journey 2](https://github.c
 <div align="center">
 
 [![Minecraft Version](https://img.shields.io/badge/Minecraft-1.12.2-yellow.svg?style=for-the-badge)](/manifest.json)
-[![Version](https://img.shields.io/badge/Version-1.1.0-orange.svg?style=for-the-badge)](https://github.com/dazhige666/Divine-Journey-2-Modren/releases)
+[![Version](https://img.shields.io/badge/Version-1.1.1-orange.svg?style=for-the-badge)](https://github.com/dazhige666/Divine-Journey-2-Modren/releases)
 [![License](https://img.shields.io/badge/License-GPL--3.0-yellow.svg?style=for-the-badge)](/LICENSE)
 [![Based on Divine Journey 2](https://img.shields.io/badge/Based%20on-DJ2%202.23.4-blue.svg?style=for-the-badge)](https://github.com/Divine-Journey-2/Divine-Journey-2)
 
@@ -13,12 +13,21 @@ Minecraft 1.12.2 专家级整合包，基于 [Divine Journey 2](https://github.c
 
 ## 这是什么
 
-DJ2 Modern 是 Divine Journey 2 的改版，当前是 1.1.0。改造集中在四个方向：
+DJ2 Modern 是 Divine Journey 2 的改版，当前是 1.1.1。改造集中在四个方向：
 
 - **跑得更快**：启动路径上做了三处针对性改动，见下面的[性能](#性能)一节。
 - **维护得下去**：停更的多方块机器体系换成 MMCE，HUD 与小地图换成还在更新的替代品，运行层迁到 Cleanroom。
 - **中文内置**：任务书、本包自定义文本与各模组的汉化覆盖都随包分发，中文不再依赖运行时下载。
 - **界面重做**：图片化主菜单，按钮文字走原版语言键（跟着游戏语言走）。
+
+## 1.1.1 更新了什么
+
+| 方向 | 内容 |
+|---|---|
+| 新增模组 | Fancy Outlines 1.0.3（方块高亮框颜色/宽度可调）；自定义补丁模组 Dj2JeiIdFix 1.0.0（修复 MMCE 的 JEI 材料资源 ID 为 null，JEI 浏览历史恢复）；manifest 242 条 |
+| 模组升级 | Universal Tweaks 1.20.0 → 1.21.0，并关闭 HammerLib 联网检查（避免启动卡顿/超时） |
+| 配方 | 原木 ×2 → 木棍 ×16；橡木抽屉 1x1 / 1x2 / 2x2 支持任意非原版木板（矿物词典） |
+| 修复 | 刷怪机 JEI 页「消耗 / 产出 生命源质」中文乱码；HEI 4.38.0 + JEI Utilities 0.2.15 打开背包崩溃（1.1.1 从根因修复，浏览历史重新开启） |
 
 ## 1.1.0 更新了什么
 
@@ -148,7 +157,7 @@ An expert-level Minecraft 1.12.2 modpack, built on [Divine Journey 2](https://gi
 <div align="center">
 
 [![Minecraft Version](https://img.shields.io/badge/Minecraft-1.12.2-yellow.svg?style=for-the-badge)](/manifest.json)
-[![Version](https://img.shields.io/badge/Version-1.1.0-orange.svg?style=for-the-badge)](https://github.com/dazhige666/Divine-Journey-2-Modren/releases)
+[![Version](https://img.shields.io/badge/Version-1.1.1-orange.svg?style=for-the-badge)](https://github.com/dazhige666/Divine-Journey-2-Modren/releases)
 [![License](https://img.shields.io/badge/License-GPL--3.0-yellow.svg?style=for-the-badge)](/LICENSE)
 [![Based on Divine Journey 2](https://img.shields.io/badge/Based%20on-DJ2%202.23.4-blue.svg?style=for-the-badge)](https://github.com/Divine-Journey-2/Divine-Journey-2)
 
@@ -156,12 +165,21 @@ An expert-level Minecraft 1.12.2 modpack, built on [Divine Journey 2](https://gi
 
 ## What this is
 
-DJ2 Modern is a rework of Divine Journey 2, currently at 1.1.0. It goes in four directions:
+DJ2 Modern is a rework of Divine Journey 2, currently at 1.1.1. It goes in four directions:
 
 - **Start faster.** Three targeted changes on the startup path — see [Performance](#performance).
 - **Stay maintainable.** The abandoned multiblock system is replaced by MMCE, the HUD and minimap by mods that are still updated, and the runtime moved to Cleanroom.
 - **Ship Chinese.** The quest book, this pack's own text and the per-mod Chinese overrides are all bundled, so Chinese no longer depends on a runtime download.
 - **Redo the interface.** An image-based main menu whose button labels come from vanilla language keys, so they follow the game language.
+
+## What changed in 1.1.1
+
+| Area | Change |
+|---|---|
+| New mods | Fancy Outlines 1.0.3 (customizable block highlight outline); Dj2JeiIdFix 1.0.0, a small patch mod fixing null JEI ingredient resource IDs from MMCE and re-enabling JEI browsing history; manifest now 242 entries |
+| Upgrades | Universal Tweaks 1.20.0 → 1.21.0 with the HammerLib URL check disabled (avoids startup stalls/timeouts) |
+| Recipes | 2 logs → 16 sticks; oak drawers 1x1 / 1x2 / 2x2 accept any non-vanilla planks (ore dictionary) |
+| Fixes | Mojibake in the Mob Loot Fabricator JEI page (life essence consume/produce); crash when opening inventory with HEI 4.38.0 + JEI Utilities 0.2.15, fixed at the root with browsing history re-enabled |
 
 ## What changed in 1.1.0
 
